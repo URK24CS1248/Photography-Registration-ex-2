@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Photography Portfolio - Booking Registration</title>
+
+<style>
+body{
+    font-family:Arial;
+    background:#f5f5f5;
+}
+
+h2{
+    text-align:center;
+    color:#8B4513;
+}
+
+form{
+    width:450px;
+    margin:auto;
+    background:white;
+    padding:20px;
+    border:1px solid gray;
+    border-radius:10px;
+    box-shadow:0 0 10px lightgray;
+}
+
+input,select,textarea{
+    width:100%;
+    padding:8px;
+    margin-top:5px;
+    margin-bottom:10px;
+}
+
+input[type=radio],
+input[type=checkbox],
+input[type=color],
+input[type=range],
+input[type=file]{
+    width:auto;
+}
+
+input[type=submit],
+input[type=reset]{
+    width:120px;
+    background:#8B4513;
+    color:white;
+    border:none;
+    cursor:pointer;
+    padding:10px;
+}
+</style>
+
+</head>
+
+<body>
+
+<h2>Photography Portfolio - Client Booking Form</h2>
+
+<form>
+
+<label>Client Name</label>
+<input type="text"
+placeholder="Enter your full name"
+required>
+
+<label>Email Address</label>
+<input type="email"
+placeholder="example@gmail.com"
+required>
+
+<label>Create Password</label>
+<input type="password"
+placeholder="Enter Password"
+required>
+
+<label>Client Age</label>
+<input type="number"
+min="18"
+max="70"
+required>
+
+<label>Event Date</label>
+<input type="date">
+
+<label>Gender</label><br>
+
+<input type="radio" name="gender"> Male
+<input type="radio" name="gender"> Female
+<input type="radio" name="gender"> Other
+
+<br><br>
+
+<label>Select Photography Package</label>
+
+<select required>
+<option value="">--Choose Package--</option>
+<option>Wedding Photography</option>
+<option>Pre-Wedding Shoot</option>
+<option>Birthday Photography</option>
+<option>Fashion Photography</option>
+<option>Nature Photography</option>
+<option>Wildlife Photography</option>
+<option>Event Photography</option>
+</select>
+
+<label>Photography Services Required</label><br>
+
+<input type="checkbox"> Photo Shoot
+<input type="checkbox"> Video Shoot
+<input type="checkbox"> Drone Photography
+<input type="checkbox"> Album Design
+
+<br><br>
+
+<label>Event Location</label>
+
+<textarea rows="4"
+placeholder="Enter event location"></textarea>
+
+<label>Preferred Theme Color</label><br>
+
+<input type="color">
+
+<br><br>
+
+<label>Upload Sample Image / Reference Photo</label><br>
+
+<input type="file">
+
+<br><br>
+
+<label>Photography Style Preference</label><br>
+
+<input type="range"
+min="0"
+max="100">
+
+<br><br>
+
+<label>Mobile Number</label>
+
+<input type="text"
+placeholder="10-digit Mobile Number"
+pattern="[0-9]{10}"
+required>
+
+<input type="submit" value="Book Now">
+
+<input type="reset" value="Clear">
+
+</form>
+
+</body>
+</html>
